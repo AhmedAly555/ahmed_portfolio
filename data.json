@@ -1,0 +1,214 @@
+{
+  "name": "Ahmed Mohamed Aly",
+  "title": "Flutter Developer",
+  "email": "ahmaly555@gmail.com",
+  "phone": "+201206543069",
+  "location": "Cairo, Egypt",
+  "role": "Cross-Platform Mobile Developer · Flutter",
+  "militaryService": "Completed",
+  "education": "ITI Graduate · 2025",
+  "degree": "Bachelor of Computer Science & IT",
+  "university": "New Cairo Academy",
+  "gpa": "2.8",
+  "graduationYear": "2023",
+  "linkedin": "https://www.linkedin.com/in/ahmed-m-aly",
+  "github": "https://github.com",
+  
+  "hero": {
+    "badge": "Available for opportunities",
+    "tagline": "Cross-platform mobile engineer crafting high-quality production apps for iOS & Android. Clean code, real impact."
+  },
+  
+  "stats": {
+    "years": "3+",
+    "yearsLabel": "Years Learning",
+    "apps": "8+",
+    "appsLabel": "Apps Built",
+    "published": "2+",
+    "publishedLabel": "Published Apps"
+  },
+  
+  "about": {
+    "highlights": [
+      "Flutter & Dart",
+      "Clean Architecture",
+      "RESTful APIs",
+      "Firebase",
+      "Agile / Scrum",
+      "Google Play Published"
+    ],
+    "paragraphs": [
+      "I'm a Flutter developer with hands-on experience building and shipping production mobile applications. I specialize in creating smooth, maintainable cross-platform apps that run on both iOS and Android.",
+      "I completed my Bachelor's in Computer Science at New Cairo Academy and furthered my skills through ITI's intensive front-end and cross-platform mobile program. I bring clean code habits, Agile experience, and a sharp eye for UI to every project.",
+      "My work spans logistics apps, attendance systems, GYM management, e-learning platforms, and more — always with a focus on real-world usability."
+    ]
+  },
+  
+  "skills": [
+    {
+      "icon": "📱",
+      "iconClass": "blue",
+      "title": "Mobile Development",
+      "desc": "Core mobile stack",
+      "tags": ["Flutter", "Dart", "iOS", "Android", "Google Play", "App Store"],
+      "featured": [0, 1]
+    },
+    {
+      "icon": "🌐",
+      "iconClass": "purple",
+      "title": "Frontend & Web",
+      "desc": "Web technologies",
+      "tags": ["HTML5", "CSS3", "JavaScript ES6", "WebView", "UI/UX"],
+      "featured": []
+    },
+    {
+      "icon": "⚙️",
+      "iconClass": "orange",
+      "title": "Backend & Services",
+      "desc": "APIs and data",
+      "tags": ["Firebase", "RESTful APIs", "C#", "QR Integration"],
+      "featured": [0]
+    },
+    {
+      "icon": "🛠️",
+      "iconClass": "blue",
+      "title": "Dev Practices",
+      "desc": "Workflow & methodology",
+      "tags": ["Agile / Scrum", "Clean Code", "Code Review", "Sprint Planning", "Git"],
+      "featured": []
+    },
+    {
+      "icon": "🎓",
+      "iconClass": "purple",
+      "title": "Education",
+      "desc": "Formal training",
+      "tags": ["ITI Graduate", "BSc Comp. Sci.", "OOP", "Data Structures"],
+      "featured": [0]
+    },
+    {
+      "icon": "🤝",
+      "iconClass": "orange",
+      "title": "Soft Skills",
+      "desc": "People & communication",
+      "tags": ["Communication", "Presentation", "Team Leader", "Problem Solving"],
+      "featured": []
+    }
+  ],
+  
+  "projects": [
+    {
+      "icon": "📦",
+      "iconClass": "blue",
+      "badge": "Live",
+      "company": "The73Agency · Saudi Arabia · 2025",
+      "name": "Zony — Logistics App",
+      "desc": "A PUDO (Pick Up Drop Off) logistics app streamlining last-mile delivery. Features QR-based package handover, real-time notifications, returned package tracking, and an admin dashboard.",
+      "techs": ["Flutter", "Dart", "RESTful API", "QR Code", "Real-time"]
+    },
+    {
+      "icon": "✅",
+      "iconClass": "purple",
+      "badge": "Published",
+      "company": "TECFY · Cairo · 2025",
+      "name": "Attendance App",
+      "desc": "A production Flutter app on Google Play & App Store. Supports employee attendance tracking, task management, and leave management for multiple companies with Agile development workflow.",
+      "techs": ["Flutter", "Agile", "Google Play", "App Store", "API"]
+    },
+    {
+      "icon": "💪",
+      "iconClass": "orange",
+      "badge": "Published",
+      "company": "The73Agency · 2022",
+      "name": "Life Fitness & Health Club",
+      "desc": "GYM management system — rebuilt from a tablet-only app to a fully responsive mobile & tablet experience with additional features. Published on Google Play Store.",
+      "techs": ["Flutter", "Responsive", "Google Play", "Tablet UI"]
+    },
+    {
+      "icon": "🏥",
+      "iconClass": "green",
+      "badge": "Freelance",
+      "company": "The73Agency · Saudi Arabia · 2023",
+      "name": "Ehgez Makany & El-Doctor Cars",
+      "desc": "Integrated website mode via WebViews into native Flutter apps with enhancements for performance, usability, and seamless web-to-app bridging for Saudi market clients.",
+      "techs": ["Flutter", "WebView", "Dart", "UX"]
+    },
+    {
+      "icon": "🎓",
+      "iconClass": "blue",
+      "badge": "",
+      "company": "Graduation Project · Team Leader",
+      "name": "E-Learning Platform",
+      "desc": "Full e-learning platform offering free courses by integrating YouTube and Udemy APIs. Focused on scalable content delivery, clean architecture, and team leadership.",
+      "techs": ["Flutter", "YouTube API", "Udemy API", "Clean Arch"]
+    },
+    {
+      "icon": "🏗️",
+      "iconClass": "purple",
+      "badge": "",
+      "company": "Personal Project",
+      "name": "Heaven Life — Web Portfolio",
+      "desc": "Responsive construction company portfolio website built with HTML, CSS, and JavaScript. Focused on clean UI, structured content presentation, and user-friendly navigation.",
+      "techs": ["HTML5", "CSS3", "JavaScript", "Responsive"]
+    }
+  ],
+  
+  "experience": [
+    {
+      "icon": "💼",
+      "iconClass": "",
+      "period": "May 2025 – Aug 2025",
+      "periodClass": "",
+      "type": "Full-time · On-site · Intern",
+      "title": "Flutter Developer Intern",
+      "company": "TECFY Company · Cairo, Egypt",
+      "points": [
+        "Worked on a production Flutter app (Attendance) published on Google Play & App Store, used by multiple companies.",
+        "Participated in sprint planning and architectural decisions in a real Agile corporate environment.",
+        "Integrated and consumed RESTful APIs, handling data flow, edge cases, and error scenarios effectively.",
+        "Refactored legacy code for performance and maintainability; received feedback through regular code reviews."
+      ]
+    },
+    {
+      "icon": "🌐",
+      "iconClass": "accent2",
+      "period": "Aug 2022 – Present",
+      "periodClass": "p2",
+      "type": "Project-based · Remote",
+      "title": "Flutter Developer",
+      "company": "The73Agency · Remote",
+      "points": [
+        "Delivered Zony logistics app (Saudi Arabia, 2025) — PUDO delivery system with QR scanning & real-time notifications.",
+        "Built WebView-based apps for Ehgez Makany and El-Doctor Cars (Saudi Arabia, Dec 2023).",
+        "Developed and published Life Fitness & Health Club GYM management app (2022).",
+        "Collaborated with technical and non-technical stakeholders across international clients."
+      ]
+    },
+    {
+      "icon": "🏫",
+      "iconClass": "accent3",
+      "period": "March 2025 – June 2025",
+      "periodClass": "p3",
+      "type": "Training Program",
+      "title": "Front-End & Cross-Platform Mobile Dev",
+      "company": "ITI — Information Technology Institute (Portside)",
+      "points": [
+        "Completed an intensive program covering front-end web development and Flutter cross-platform mobile development.",
+        "Gained structured, industry-aligned training with real project experience."
+      ]
+    },
+    {
+      "icon": "🎓",
+      "iconClass": "accent2",
+      "period": "2020 – 2023",
+      "periodClass": "p2",
+      "type": "Bachelor's Degree",
+      "title": "Bachelor of Computer Science & IT",
+      "company": "New Cairo Academy · GPA: 2.8",
+      "points": [
+        "Studied core CS fundamentals: data structures, algorithms, OOP, and software engineering.",
+        "Led graduation project team building a full E-Learning platform with YouTube & Udemy API integration.",
+        "Completed Dart, OOP, and Flutter courses on Udemy alongside academic studies (2021)."
+      ]
+    }
+  ]
+}
